@@ -59,10 +59,9 @@
 
 ## 参考
 
-- [PLAN_BEAUTY_SALON.md](../PLAN_BEAUTY_SALON.md) — シリーズ全体の方向性
 - [spec.md](./spec.md) — 本ペルソナの仕様
-- [fitness-gym/totonoi](../../fitness-gym/totonoi/) — 和モダン・縦組み明朝の最近接兄弟
-- [vintage-sundries/mingei](../../vintage-sundries/mingei/) — 印章モチーフ・縦組み
+- [fitness-gym/totonoi](https://github.com/torifo/design-fitness-gym-totonoi) — 和モダン・縦組み明朝の最近接兄弟
+- [vintage-sundries/mingei](https://github.com/torifo/design-vintage-sundries-mingei) — 印章モチーフ・縦組み
 
 ---
 
